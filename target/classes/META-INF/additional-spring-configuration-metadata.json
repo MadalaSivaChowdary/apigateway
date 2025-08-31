@@ -1,0 +1,5 @@
+{"properties": [{
+  "name": "springdoc.swagger-ui.urls[2].url",
+  "type": "java.lang.String",
+  "description": "A description for 'springdoc.swagger-ui.urls[2].url'"
+}]}
